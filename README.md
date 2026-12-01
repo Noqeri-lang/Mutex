@@ -1,4 +1,4 @@
-# Mutex (noqeri-sync)
+# Mutex
 
 **Synchronization.**
 
