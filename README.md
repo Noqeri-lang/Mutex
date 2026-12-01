@@ -1,6 +1,10 @@
-# noqeri-sync
+# Mutex ()
 
-Part of the Noqeri project ecosystem.
+**Synchronization.**
+
+## Overview
+
+Mutex provides synchronization primitives for coordinating concurrent tasks and shared state.
 
 ## License
 
